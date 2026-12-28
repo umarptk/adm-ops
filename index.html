@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>Admin OPS · Operations workspace</title>
+<link rel="stylesheet" href="style.css">
+<header><b><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#29ddaf"/><path d="M6 21h7l4-11 6 20 4-9h7" fill="none" stroke="#092b32" stroke-width="3"/></svg> Admin OPS</b><small>DEMO · DATA SINTETIS</small><button id="theme">Tema gelap</button></header>
+<main>
+<div class="row"><div><small>RUANG OPERASI &nbsp; / &nbsp; STASIUN AURORA</small><h1 id="title"></h1></div><button id="reset">Ulangi demo</button></div>
+<section class="hero"><div><small id="time"></small><h2 id="lead"></h2><p id="summary"></p></div><div class="ring"><strong id="score"></strong></div></section>
+<div class="grid"><div>
+<article><div class="row"><h2>Daftar pekerjaan</h2><small id="count"></small></div><p>Tandai pekerjaan yang sudah diperiksa.</p><div id="list"></div></article>
+<article><div class="row"><h2>QuakeCourier</h2><span id="state"></span></div>
+<p id="feed" aria-live="polite"></p><button id="event">Simulasikan event</button> <button id="outage">Putus koneksi</button></article></div>
+<div><article><h2>Serah terima</h2><label for="notes">Catatan untuk dinas berikutnya</label><textarea id="notes" maxlength="320" rows="3" placeholder="Tambahkan catatan…"></textarea><small>PRATINJAU DRAF</small><pre id="draft"></pre>
+<button id="copy">Salin draf</button> <button class="primary" id="finish" disabled>Selesai serah terima</button><p id="hint" role="status"></p></article>
+<article><h2>Riwayat dinas</h2><div id="history"></div></article></div></div>
+<footer>Simulasi lokal · Tidak ada pengiriman pesan atau koneksi ke sistem operasional.</footer></main><script src="demo.js"></script></html>
