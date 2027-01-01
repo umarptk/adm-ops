@@ -46,3 +46,7 @@ $('event').onclick=()=>{if(!online)return;events.unshift('SIM-'+String(events.le
 $('outage').onclick=()=>{online=!online;render()};
 $('theme').onclick=()=>{$('theme').textContent=document.body.classList.toggle('dark')?'Tema terang':'Tema gelap'};
 $('notes').oninput=()=>{copied='';render()};$('reset').onclick=reset;reset();
+
+/* Display-only route. Never establishes a session or grants real access. */
+const viaPortal = {'#demo-operator':'Operator','#demo-admin':'Admin'}[location.hash];
+if(viaPortal) $('demo-mode').textContent = 'SIMULASI PORTAL / ' + viaPortal;
