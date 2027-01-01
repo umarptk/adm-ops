@@ -1,0 +1,2 @@
+# Optional portal demo
+The existing standalone demo remains the default at index.html. Use portal.html for a synthetic launcher. Serve the entire folder at any subpath, including /ops/; all asset links are relative. No network dependency, tracking or office credentials. Role labels are illustrative only. They are not access controls. Real integration belongs on a private server with verified server-side authorization. Never use this sample as a fallback for a production outage.
